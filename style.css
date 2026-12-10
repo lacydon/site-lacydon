@@ -1,0 +1,49 @@
+:root {
+  --encre: #14233a;
+  --mer: #1f4e6b;
+  --sable: #f6f3ee;
+  --pierre: #6b6f76;
+  --ligne: #ddd6cb;
+  --max: 46rem;
+}
+* { box-sizing: border-box; }
+html { font-size: 17px; }
+body {
+  margin: 0;
+  background: var(--sable);
+  color: var(--encre);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  line-height: 1.6;
+}
+header, main, footer { max-width: var(--max); margin: 0 auto; padding: 0 1.25rem; }
+header {
+  display: flex; justify-content: space-between; align-items: baseline;
+  padding-top: 2rem; padding-bottom: 1rem; border-bottom: 1px solid var(--ligne);
+}
+.marque {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.5rem; letter-spacing: .04em; color: var(--encre); text-decoration: none;
+}
+nav a { color: var(--pierre); text-decoration: none; margin-left: 1.1rem; font-size: .9rem; }
+nav a:hover, nav a[aria-current] { color: var(--mer); }
+main { padding-top: 2.5rem; padding-bottom: 3rem; }
+h1, h2, h3 { font-family: Georgia, "Times New Roman", serif; font-weight: normal; line-height: 1.25; }
+h1 { font-size: 2.1rem; margin: 0 0 1rem; }
+h2 { font-size: 1.35rem; margin: 2.2rem 0 .6rem; color: var(--mer); }
+h3 { font-size: 1.1rem; margin: 1.4rem 0 .4rem; }
+p, li { max-width: 40rem; }
+a { color: var(--mer); }
+.chapeau { font-size: 1.15rem; color: var(--pierre); max-width: 36rem; }
+.cartes { display: grid; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); gap: 1rem; margin-top: 2rem; }
+.carte { background: #fff; border: 1px solid var(--ligne); border-radius: 6px; padding: 1.2rem 1.3rem; }
+.carte h2 { margin-top: 0; font-size: 1.15rem; }
+.carte p { margin-bottom: 0; font-size: .95rem; }
+.maj { color: var(--pierre); font-size: .9rem; }
+table { border-collapse: collapse; width: 100%; font-size: .95rem; margin: .8rem 0; }
+th, td { text-align: left; padding: .5rem .6rem; border-bottom: 1px solid var(--ligne); vertical-align: top; }
+th { font-weight: 600; }
+footer {
+  border-top: 1px solid var(--ligne); padding-top: 1.2rem; padding-bottom: 2rem;
+  color: var(--pierre); font-size: .85rem;
+}
+footer a { color: var(--pierre); }
