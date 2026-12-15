@@ -93,3 +93,37 @@ th { font-weight: 600; background: #f3ede4; }
 footer { border-top: 1px solid var(--ligne); }
 .pied { max-width: var(--max); margin: 0 auto; padding: 1.4rem 1.25rem 2.2rem; color: var(--pierre); font-size: .85rem; display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
 .pied a { color: var(--pierre); }
+
+/* Pages des jeux */
+.jeu-bandeau { background: #0b0a18; color: #f4f2ff; }
+.jeu-bandeau.arcade { background: #0a1622; }
+.jeu-bandeau-int { max-width: var(--max); margin: 0 auto; padding: 2.2rem 1.25rem 3rem; }
+.jeu-bandeau h1 { margin: 1.2rem 0 .6rem; line-height: 1; }
+.jeu-logo { display: block; height: clamp(48px, 9vw, 72px); width: auto; }
+.jeu-bandeau h1 { display: flex; align-items: center; gap: .9rem; }
+.jeu-embleme { width: clamp(56px, 10vw, 72px); height: auto; border-radius: 22%; flex: none; }
+.jeu-nom { font-size: clamp(2.2rem, 6vw, 3.4rem); }
+.jeu-nom .m1 { color: #ff7a3d; }
+.jeu-nom .m2 { color: #4cc9ff; }
+.jeu-bandeau .accroche { font-family: var(--titres); font-size: clamp(1.3rem, 3vw, 1.7rem); margin: 0 0 .6rem; color: #ffd166; }
+.jeu-bandeau.arcade .accroche { color: #6cdbdf; }
+.jeu-bandeau .chapo { max-width: 38rem; margin: 0 0 1.2rem; color: #c9c6e4; font-size: 1.08rem; }
+.jeu-bandeau .plateformes { margin: 0; color: #c9c6e4; font-size: .95rem; }
+.jeu-bandeau .pastille { background: #ffd166; color: #14233a; margin-right: .4rem; }
+.jeu-bandeau.arcade .pastille { background: #6cdbdf; }
+.retour { color: #c9c6e4; text-decoration: none; font-size: .92rem; }
+.retour:hover { color: #fff; }
+.jeu-page .carte h3 { margin-top: 0; }
+.jeu-plus { color: var(--pierre); margin: 1.1rem 0 0; max-width: 40rem; }
+.jeu-video { display: block; width: 100%; max-width: 360px; height: auto; border-radius: var(--rayon); background: #0b0a18; box-shadow: 0 10px 30px rgba(20, 35, 58, .18); }
+.captures { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 20rem), 1fr)); }
+.captures.portrait { grid-template-columns: repeat(auto-fill, minmax(min(100%, 12rem), 1fr)); }
+.captures figure { margin: 0; }
+.captures img { display: block; width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--ligne); background: #0b0a18; }
+.captures figcaption { font-size: .88rem; color: var(--pierre); margin-top: .45rem; }
+.jeu-note { margin-top: 2.5rem; color: var(--pierre); font-size: .9rem; font-style: italic; }
+.carte .lien-jeu { color: inherit; text-decoration: none; }
+.carte .lien-jeu::after { content: ""; position: absolute; inset: 0; border-radius: var(--rayon); }
+.carte .lien-jeu:focus-visible { outline: none; }
+.carte:has(.lien-jeu:focus-visible) { outline: 3px solid var(--mer); outline-offset: 2px; }
+.carte.jeu .vignette { display: block; width: 44px; height: 44px; border-radius: 12px; }
