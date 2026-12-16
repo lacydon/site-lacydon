@@ -109,6 +109,7 @@ footer { border-top: 1px solid var(--ligne); }
 .jeu-bandeau.arcade .accroche { color: #6cdbdf; }
 .jeu-bandeau .chapo { max-width: 38rem; margin: 0 0 1.2rem; color: #c9c6e4; font-size: 1.08rem; }
 .jeu-bandeau .plateformes { margin: 0; color: #c9c6e4; font-size: .95rem; }
+.jeu-bandeau .plateformes a { color: #ffd166; }
 .jeu-bandeau .pastille { background: #ffd166; color: #14233a; margin-right: .4rem; }
 .jeu-bandeau.arcade .pastille { background: #6cdbdf; }
 .retour { color: #c9c6e4; text-decoration: none; font-size: .92rem; }
